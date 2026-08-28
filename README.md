@@ -42,3 +42,28 @@ The objective is to ensure that these individual components work together withou
 6. Final System Output
 The final system provides a combined understanding of the road, including:
 Lane information + Pothole detection + Pothole location + Pothole distance/depth
+REPOSITORY STRUCTURE:
+Project/
+│
+├── README.md
+├── requirements.txt
+├── app.py
+│
+├── dataset/
+│   ├── train/
+│   └── test/
+│
+├── models/
+│   └── model.pkl
+│
+├── static/
+│   ├── css/
+│   ├── js/
+│   └── images/
+│
+├── templates/
+│   ├── index.html
+│   └── result.html
+│
+└── utils/
+    └── disease_info.py
