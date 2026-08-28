@@ -42,6 +42,7 @@ The objective is to ensure that these individual components work together withou
 6. Final System Output
 The final system provides a combined understanding of the road, including:
 Lane information + Pothole detection + Pothole location + Pothole distance/depth
+
 REPOSITORY STRUCTURE:
 Project/
 │
